@@ -1,0 +1,10 @@
+^E:\PROJECTS C++\FIRST_PROJECT\BUILD\CMAKEFILES\4246F91CB69E7EB030ADF73C28A8E86D\GENERATE.STAMP.RULE
+setlocal
+D:\bin\cmake.exe "-SE:/Projects C++/First_Project" "-BE:/Projects C++/First_Project/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "E:/Projects C++/First_Project/build/HelloCMake.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
