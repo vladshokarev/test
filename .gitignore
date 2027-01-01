@@ -1,0 +1,7 @@
+.vs/
+build/
+x64/
+*.ipch
+*.obj
+*.exe
+*.pdb
